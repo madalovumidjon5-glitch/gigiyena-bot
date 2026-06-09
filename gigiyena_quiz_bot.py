@@ -19,7 +19,7 @@ from telegram.ext import (
 # ============================================================
 #  1. BOT TOKENI — @BotFather dan olingan tokenni shu yerga yozing
 # ============================================================
-BOT_TOKEN = "SIZNING_BOT_TOKENINGIZ"   # <-- o'zgartiring!
+BOT_TOKEN = "8937415258:AAHRWgQQhGLFGJryp-RMVvdy4bXnvJuwjlE"   # <-- o'zgartiring!
 
 # ============================================================
 #  2. SAVOLLAR — hamma savol shu yerda (146 ta, takrorlarsiz)
